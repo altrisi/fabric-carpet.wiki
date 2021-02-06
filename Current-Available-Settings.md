@@ -1,671 +1,671 @@
 # Carpet Mod Settings
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: ## antiCheatDisabled
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: Prevents players from rubberbanding when moving too fast  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: ... or being kicked out for 'flying'  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: Puts more trust in clients positioning  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: Increases player allowed mining distance to 32 blocks  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Type: `boolean`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Default value: `false`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Required options: `true`, `false`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Categories: `CREATIVE`, `SURVIVAL`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]:   
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: ## carpets
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: Placing carpets may issue carpet commands for non-op players  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Type: `boolean`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Default value: `false`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Required options: `true`, `false`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Categories: `SURVIVAL`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]:   
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: ## chainStone
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: Chains will stick to each other on the long ends  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: and will stick to other blocks that connect to them directly.  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: With stick_to_all: it will stick even if not visually connected  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Type: `String`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Default value: `false`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Required options: `true`, `false`, `stick_to_all`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Categories: `EXPERIMENTAL`, `FEATURE`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]:   
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: ## cleanLogs
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: Removes abnoxious messages from the logs  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: Doesn't display 'Maximum sound pool size 247 reached'  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: Which is normal with decent farms and contraptions  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Type: `boolean`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Default value: `false`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Required options: `true`, `false`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Categories: `SURVIVAL`, `CLIENT`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Additional notes:  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]:   * Its a client command so can be issued and potentially be effective when connecting to non-carpet/vanilla servers. In these situations (on vanilla servers) it will only affect the executing player, so each player needs to type it separately for the desired effect  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]:   
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: ## combineXPOrbs
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: XP orbs combine with other into bigger orbs  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Type: `boolean`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Default value: `false`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Required options: `true`, `false`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Categories: `FEATURE`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]:   
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: ## commandDistance
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: Enables /distance command to measure in game distance between points  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: Also enables brown carpet placement action if 'carpets' rule is turned on as well  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Type: `String`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Default value: `true`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Suggested options: `true`, `false`, `ops`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Categories: `COMMAND`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Additional notes:  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]:   * It has an accompanying command  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]:   * Can be limited to 'ops' only, or a custom permission level  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]:   
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: ## commandDraw
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: Enables /draw commands  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: ... allows for drawing simple shapes or  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: other shapes which are sorta difficult to do normally  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Type: `String`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Default value: `ops`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Suggested options: `true`, `false`, `ops`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Categories: `COMMAND`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Additional notes:  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]:   * It has an accompanying command  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]:   * Can be limited to 'ops' only, or a custom permission level  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]:   
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: ## commandInfo
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: Enables /info command for blocks  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: Also enables gray carpet placement action  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: if 'carpets' rule is turned on as well  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Type: `String`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Default value: `true`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Suggested options: `true`, `false`, `ops`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Categories: `COMMAND`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Additional notes:  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]:   * It has an accompanying command  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]:   * Can be limited to 'ops' only, or a custom permission level  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]:   
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: ## commandLog
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: Enables /log command to monitor events via chat and overlays  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Type: `String`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Default value: `true`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Suggested options: `true`, `false`, `ops`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Categories: `COMMAND`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Additional notes:  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]:   * It has an accompanying command  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]:   * Can be limited to 'ops' only, or a custom permission level  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]:   
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: ## commandPerimeterInfo
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: Enables /perimeterinfo command  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: ... that scans the area around the block for potential spawnable spots  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Type: `String`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Default value: `true`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Suggested options: `true`, `false`, `ops`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Categories: `COMMAND`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Additional notes:  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]:   * It has an accompanying command  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]:   * Can be limited to 'ops' only, or a custom permission level  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]:   
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: ## commandPlayer
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: Enables /player command to control/spawn players  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Type: `String`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Default value: `ops`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Suggested options: `true`, `false`, `ops`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Categories: `COMMAND`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Additional notes:  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]:   * It has an accompanying command  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]:   * Can be limited to 'ops' only, or a custom permission level  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]:   
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: ## commandProfile
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: Enables /profile command to monitor game performance  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: subset of /tick command capabilities  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Type: `String`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Default value: `true`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Suggested options: `true`, `false`, `ops`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Categories: `COMMAND`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Additional notes:  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]:   * It has an accompanying command  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]:   * Can be limited to 'ops' only, or a custom permission level  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]:   
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: ## commandScript
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: Enables /script command  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: An in-game scripting API for Scarpet programming language  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Type: `String`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Default value: `true`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Suggested options: `true`, `false`, `ops`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Categories: `COMMAND`, `SCARPET`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Additional notes:  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]:   * It has an accompanying command  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]:   * Can be limited to 'ops' only, or a custom permission level  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]:   
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: ## commandScriptACE
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: Enables restrictions for arbitrary code execution with scarpet  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: Users that don't have this permission level  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: won't be able to load apps or /script run  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Type: `String`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Default value: `ops`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Suggested options: `true`, `false`, `ops`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Categories: `COMMAND`, `SCARPET`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Additional notes:  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]:   * Also controls permission level of commands executed via `run()`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]:   * It has an accompanying command  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]:   * Can be limited to 'ops' only, or a custom permission level  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]:   
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: ## commandSpawn
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: Enables /spawn command for spawn tracking  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Type: `String`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Default value: `ops`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Suggested options: `true`, `false`, `ops`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Categories: `COMMAND`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Additional notes:  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]:   * It has an accompanying command  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]:   * Can be limited to 'ops' only, or a custom permission level  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]:   
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: ## commandTick
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: Enables /tick command to control game clocks  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Type: `String`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Default value: `ops`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Suggested options: `true`, `false`, `ops`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Categories: `COMMAND`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Additional notes:  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]:   * It has an accompanying command  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]:   * Can be limited to 'ops' only, or a custom permission level  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]:   
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: ## commandTrackAI
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: Allows to track mobs AI via /track command  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Type: `String`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Default value: `ops`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Suggested options: `true`, `false`, `ops`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Categories: `COMMAND`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Additional notes:  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]:   * It has an accompanying command  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]:   * Can be limited to 'ops' only, or a custom permission level  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]:   
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: ## creativeFlyDrag
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: Creative air drag  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: Increased drag will slow down your flight  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: So need to adjust speed accordingly  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: With 1.0 drag, using speed of 11 seems to matching vanilla speeds.  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: Purely client side setting, meaning that  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: having it set on the decicated server has no effect  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: but this also means it will work on vanilla servers as well  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Type: `double`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Default value: `0.09`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Required options:   
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Categories: `CREATIVE`, `CLIENT`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Additional notes:  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]:   * Must be between 0 and 1  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]:   * Its a client command so can be issued and potentially be effective when connecting to non-carpet/vanilla servers. In these situations (on vanilla servers) it will only affect the executing player, so each player needs to type it separately for the desired effect  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]:   
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: ## creativeFlySpeed
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: Creative flying speed multiplier  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: Purely client side setting, meaning that  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: having it set on the decicated server has no effect  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: but this also means it will work on vanilla servers as well  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Type: `double`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Default value: `1.0`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Required options:   
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Categories: `CREATIVE`, `CLIENT`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Additional notes:  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]:   * Must be a positive number  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]:   * Its a client command so can be issued and potentially be effective when connecting to non-carpet/vanilla servers. In these situations (on vanilla servers) it will only affect the executing player, so each player needs to type it separately for the desired effect  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]:   
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: ## creativeNoClip
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: Creative No Clip  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: On servers it needs to be set on both   
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: client and server to function properly.  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: Has no effect when set on the server only  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: Can allow to phase through walls  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: if only set on the carpet client side  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: but requires some trapdoor magic to  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: allow the player to enter blocks  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Type: `boolean`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Default value: `false`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Required options: `true`, `false`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Categories: `CREATIVE`, `CLIENT`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Additional notes:  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]:   * Its a client command so can be issued and potentially be effective when connecting to non-carpet/vanilla servers. In these situations (on vanilla servers) it will only affect the executing player, so each player needs to type it separately for the desired effect  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]:   
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: ## ctrlQCraftingFix
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: Dropping entire stacks works also from on the crafting UI result slot  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Type: `boolean`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Default value: `false`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Required options: `true`, `false`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Categories: `BUGFIX`, `SURVIVAL`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]:   
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: ## customMOTD
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: Sets a different motd message on client trying to connect to the server  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: use '_' to use the startup setting from server.properties  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Type: `String`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Default value: `_`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Suggested options: `_`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Categories: `CREATIVE`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]:   
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: ## defaultLoggers
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: sets these loggers in their default configurations for all new players  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: use csv, like 'tps,mobcaps' for multiple loggers, none for nothing  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Type: `String`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Default value: `none`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Suggested options: `none`, `tps`, `mobcaps,tps`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Categories: `CREATIVE`, `SURVIVAL`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]:   
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: ## desertShrubs
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: Saplings turn into dead shrubs in hot climates and no water access  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Type: `boolean`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Default value: `false`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Required options: `true`, `false`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Categories: `FEATURE`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]:   
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: ## explosionNoBlockDamage
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: Explosions won't destroy blocks  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Type: `boolean`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Default value: `false`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Required options: `true`, `false`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Categories: `CREATIVE`, `TNT`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]:   
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: ## extremeBehaviours
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: Edge cases are as frequent as common cases, for testing only!!  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: Velocities of items from dispensers, blaze projectiles, fireworks   
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: Directions of fireballs, wither skulls, fishing bobbers,   
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: items dropped from blocks and inventories, llamas spit, triggered trap horses  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: Damage dealt with projectiles  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: Blaze aggro sensitivity  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: Mobs spawned follow range  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Type: `boolean`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Default value: `false`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Required options: `true`, `false`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Categories: `CREATIVE`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]:   
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: ## fillLimit
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: Customizable fill/clone volume limit  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Type: `int`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Default value: `32768`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Suggested options: `32768`, `250000`, `1000000`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Categories: `CREATIVE`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Additional notes:  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]:   * You must choose a value from 1 to 20M  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]:   
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: ## fillUpdates
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: fill/clone/setblock and structure blocks cause block updates  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Type: `boolean`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Default value: `true`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Required options: `true`, `false`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Categories: `CREATIVE`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]:   
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: ## flatWorldStructureSpawning
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: Allows structure mobs to spawn in flat worlds  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Type: `boolean`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Default value: `false`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Required options: `true`, `false`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Categories: `EXPERIMENTAL`, `CREATIVE`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]:   
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: ## flippinCactus
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: Players can flip and rotate blocks when holding cactus  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: Doesn't cause block updates when rotated/flipped  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: Applies to pistons, observers, droppers, repeaters, stairs, glazed terracotta etc...  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Type: `boolean`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Default value: `false`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Required options: `true`, `false`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Categories: `CREATIVE`, `SURVIVAL`, `FEATURE`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]:   
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: ## fogOff
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: Removes fog from client in the nether and the end  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: Improves visibility, but looks weird  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Type: `boolean`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Default value: `false`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Required options: `true`, `false`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Categories: `CLIENT`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Additional notes:  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]:   * Its a client command so can be issued and potentially be effective when connecting to non-carpet/vanilla servers. In these situations (on vanilla servers) it will only affect the executing player, so each player needs to type it separately for the desired effect  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]:   
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: ## forceloadLimit
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: Customizable forceload chunk limit  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Type: `int`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Default value: `256`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Suggested options: `256`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Categories: `CREATIVE`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Additional notes:  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]:   * You must choose a value from 1 to 20M  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]:   
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: ## hardcodeTNTangle
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: Sets the horizontal random angle on TNT for debugging of TNT contraptions  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: Set to -1 for default behavior  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Type: `double`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Default value: `-1.0`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Suggested options: `-1`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Categories: `TNT`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Additional notes:  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]:   * Must be between 0 and 2pi, or -1  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]:   
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: ## hopperCounters
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: hoppers pointing to wool will count items passing through them  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: Enables /counter command, and actions while placing red and green carpets on wool blocks  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: Use /counter <color?> reset to reset the counter, and /counter <color?> to query  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: In survival, place green carpet on same color wool to query, red to reset the counters  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: Counters are global and shared between players, 16 channels available  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: Items counted are destroyed, count up to one stack per tick per hopper  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Type: `boolean`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Default value: `false`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Required options: `true`, `false`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Categories: `COMMAND`, `CREATIVE`, `FEATURE`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Additional notes:  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]:   * It has an accompanying command  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]:   
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: ## huskSpawningInTemples
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: Only husks spawn in desert temples  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Type: `boolean`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Default value: `false`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Required options: `true`, `false`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Categories: `FEATURE`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]:   
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: ## interactionUpdates
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: placing blocks cause block updates  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Type: `boolean`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Default value: `true`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Required options: `true`, `false`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Categories: `CREATIVE`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]:   
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: ## lagFreeSpawning
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: Spawning requires much less CPU and Memory  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Type: `boolean`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Default value: `false`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Required options: `true`, `false`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Categories: `OPTIMIZATION`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]:   
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: ## language
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: sets the language for carpet  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Type: `String`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Default value: `none`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Suggested options: `none`, `zh_cn`, `zh_tw`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Categories: `FEATURE`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]:   
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: ## leadFix
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: Fixes leads breaking/becoming invisible in unloaded chunks  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: You may still get visibly broken leash links on the client side, but server side the link is still there.  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Type: `boolean`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Default value: `false`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Required options: `true`, `false`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Categories: `BUGFIX`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]:   
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: ## lightEngineMaxBatchSize
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: Changes maximum light tasks batch size  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: Allows for a higher light suppression tolerance  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: setting it to 5 - Default limit defined by the game  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Type: `int`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Default value: `5`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Suggested options: `5`, `50`, `100`, `200`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Categories: `EXPERIMENTAL`, `OPTIMIZATION`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]:   
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: ## maxEntityCollisions
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: Customizable maximal entity collision limits, 0 for no limits  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Type: `int`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Default value: `0`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Suggested options: `0`, `1`, `20`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Categories: `OPTIMIZATION`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Additional notes:  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]:   * Must be a positive number  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]:   
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: ## mergeTNT
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: Merges stationary primed TNT entities  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Type: `boolean`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Default value: `false`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Required options: `true`, `false`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Categories: `TNT`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]:   
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: ## missingTools
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: Glass can be broken faster with pickaxes  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Type: `boolean`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Default value: `false`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Required options: `true`, `false`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Categories: `SURVIVAL`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]:   
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: ## movableBlockEntities
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: Pistons can push block entities, like hoppers, chests etc.  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Type: `boolean`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Default value: `false`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Required options: `true`, `false`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Categories: `EXPERIMENTAL`, `FEATURE`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]:   
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: ## onePlayerSleeping
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: One player is required on the server to cause night to pass  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Type: `boolean`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Default value: `false`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Required options: `true`, `false`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Categories: `SURVIVAL`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]:   
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: ## optimizedTNT
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: TNT causes less lag when exploding in the same spot and in liquids  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Type: `boolean`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Default value: `false`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Required options: `true`, `false`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Categories: `TNT`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]:   
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: ## persistentParrots
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: Parrots don't get of your shoulders until you receive proper damage  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Type: `boolean`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Default value: `false`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Required options: `true`, `false`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Categories: `SURVIVAL`, `FEATURE`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]:   
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: ## piglinsSpawningInBastions
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: Piglins will respawn in bastion remnants  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: Includes piglins, brutes, and a few hoglins  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Type: `boolean`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Default value: `false`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Required options: `true`, `false`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Categories: `FEATURE`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]:   
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: ## placementRotationFix
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: fixes block placement rotation issue when player rotates quickly while placing blocks  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Type: `boolean`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Default value: `false`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Required options: `true`, `false`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Categories: `BUGFIX`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]:   
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: ## portalCreativeDelay
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: Amount of delay ticks to use a nether portal in creative  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Type: `int`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Default value: `1`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Suggested options: `1`, `40`, `80`, `72000`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Categories: `CREATIVE`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Additional notes:  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]:   * You must choose a value from 1 to 72000  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]:   
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: ## portalSurvivalDelay
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: Amount of delay ticks to use a nether portal in survival  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Type: `int`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Default value: `80`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Suggested options: `1`, `40`, `80`, `72000`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Categories: `SURVIVAL`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Additional notes:  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]:   * You must choose a value from 1 to 72000  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]:   
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: ## pushLimit
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: Customizable piston push limit  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Type: `int`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Default value: `12`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Suggested options: `10`, `12`, `14`, `100`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Categories: `CREATIVE`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Additional notes:  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]:   * You must choose a value from 1 to 1024  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]:   
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: ## quasiConnectivity
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: Pistons, droppers and dispensers react if block above them is powered  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Type: `boolean`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Default value: `true`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Required options: `true`, `false`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Categories: `CREATIVE`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]:   
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: ## railPowerLimit
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: Customizable powered rail power range  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Type: `int`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Default value: `9`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Suggested options: `9`, `15`, `30`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Categories: `CREATIVE`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Additional notes:  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]:   * You must choose a value from 1 to 1024  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]:   
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: ## renewableBlackstone
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: Nether basalt generator without soul sand below   
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]:   .. will convert into blackstone instead  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Type: `boolean`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Default value: `false`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Required options: `true`, `false`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Categories: `FEATURE`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]:   
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: ## renewableCoral
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: Coral structures will grow with bonemeal from coral plants  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Type: `boolean`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Default value: `false`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Required options: `true`, `false`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Categories: `FEATURE`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]:   
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: ## renewableSponges
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: Guardians turn into Elder Guardian when struck by lightning  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Type: `boolean`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Default value: `false`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Required options: `true`, `false`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Categories: `FEATURE`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]:   
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: ## rotatorBlock
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: Cactus in dispensers rotates blocks.  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: Rotates block anti-clockwise if possible  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Type: `boolean`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Default value: `false`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Required options: `true`, `false`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Categories: `FEATURE`, `DISPENSER`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]:   
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: ## scriptsAutoload
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: Scarpet script from world files will autoload on server/world start   
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: if /script is enabled  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Type: `boolean`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Default value: `true`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Required options: `true`, `false`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: * Categories: `SCARPET`  
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]:   
-[16:16:54] [main/INFO] (Minecraft) [STDOUT]: ## shulkerSpawningInEndCities
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]: Shulkers will respawn in end cities  
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]: * Type: `boolean`  
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]: * Default value: `false`  
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]: * Required options: `true`, `false`  
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]: * Categories: `FEATURE`  
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]:   
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]: ## silverFishDropGravel
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]: Silverfish drop a gravel item when breaking out of a block  
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]: * Type: `boolean`  
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]: * Default value: `false`  
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]: * Required options: `true`, `false`  
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]: * Categories: `FEATURE`  
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]:   
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]: ## smoothClientAnimations
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]: smooth client animations with low tps settings  
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]: works only in SP, and will slow down players  
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]: * Type: `boolean`  
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]: * Default value: `false`  
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]: * Required options: `true`, `false`  
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]: * Categories: `CREATIVE`, `SURVIVAL`, `CLIENT`  
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]: * Additional notes:  
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]:   * Its a client command so can be issued and potentially be effective when connecting to non-carpet/vanilla servers. In these situations (on vanilla servers) it will only affect the executing player, so each player needs to type it separately for the desired effect  
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]:   
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]: ## spawnChunksSize
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]: Changes size of spawn chunks  
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]: Defines new radius  
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]: setting it to 0 - disables spawn chunks  
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]: * Type: `int`  
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]: * Default value: `11`  
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]: * Suggested options: `0`, `11`  
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]: * Categories: `CREATIVE`  
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]:   
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]: ## stackableShulkerBoxes
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]: Empty shulker boxes can stack to 64 when dropped on the ground  
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]: To move them around between inventories, use shift click to move entire stacks  
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]: * Type: `boolean`  
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]: * Default value: `false`  
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]: * Required options: `true`, `false`  
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]: * Categories: `SURVIVAL`, `FEATURE`  
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]:   
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]: ## structureBlockIgnored
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]: Changes the block ignored by the Structure Block  
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]: * Type: `String`  
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]: * Default value: `minecraft:structure_void`  
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]: * Suggested options: `minecraft:structure_void`, `minecraft:air`  
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]: * Categories: `CREATIVE`  
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]:   
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]: ## structureBlockLimit
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]: Customizable structure block limit of each axis  
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]: WARNING: Needs to be permanent for correct loading.  
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]: Setting 'structureBlockIgnored' to air is recommended  
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]: when saving massive structures.  
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]: Required on client of player editing the Structure Block.  
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]: 'structureBlockOutlineDistance' may be required for  
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]: correct rendering of long structures.  
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]: * Type: `int`  
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]: * Default value: `48`  
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]: * Suggested options: `48`, `96`, `192`, `256`  
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]: * Categories: `CREATIVE`, `CLIENT`  
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]: * Additional notes:  
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]:   * You have to choose a value greater or equal to 48  
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]:   * Its a client command so can be issued and potentially be effective when connecting to non-carpet/vanilla servers. In these situations (on vanilla servers) it will only affect the executing player, so each player needs to type it separately for the desired effect  
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]:   
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]: ## structureBlockOutlineDistance
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]: Customizable Structure Block outline render distance  
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]: Required on client to work properly  
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]: * Type: `double`  
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]: * Default value: `96.0`  
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]: * Suggested options: `96`, `192`, `2048`  
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]: * Categories: `CREATIVE`, `CLIENT`  
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]: * Additional notes:  
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]:   * Must be a positive number  
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]:   * Its a client command so can be issued and potentially be effective when connecting to non-carpet/vanilla servers. In these situations (on vanilla servers) it will only affect the executing player, so each player needs to type it separately for the desired effect  
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]:   
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]: ## summonNaturalLightning
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]: summoning a lightning bolt has all the side effects of natural lightning  
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]: * Type: `boolean`  
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]: * Default value: `false`  
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]: * Required options: `true`, `false`  
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]: * Categories: `CREATIVE`  
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]:   
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]: ## superSecretSetting
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]: Gbhs sgnf sadsgras fhskdpri!!!  
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]: * Type: `boolean`  
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]: * Default value: `false`  
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]: * Required options: `true`, `false`  
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]: * Categories: `EXPERIMENTAL`  
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]:   
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]: ## tntDoNotUpdate
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]: TNT doesn't update when placed against a power source  
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]: * Type: `boolean`  
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]: * Default value: `false`  
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]: * Required options: `true`, `false`  
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]: * Categories: `CREATIVE`, `TNT`  
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]:   
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]: ## tntPrimerMomentumRemoved
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]: Removes random TNT momentum when primed  
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]: * Type: `boolean`  
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]: * Default value: `false`  
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]: * Required options: `true`, `false`  
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]: * Categories: `CREATIVE`, `TNT`  
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]:   
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]: ## tntRandomRange
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]: Sets the tnt random explosion range to a fixed value  
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]: Set to -1 for default behavior  
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]: * Type: `double`  
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]: * Default value: `-1.0`  
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]: * Suggested options: `-1`  
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]: * Categories: `TNT`  
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]: * Additional notes:  
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]:   * optimizedTNT must be enabled  
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]:   * Cannot be negative, except for -1  
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]:   
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]: ## viewDistance
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]: Changes the view distance of the server.  
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]: Set to 0 to not override the value in server settings.  
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]: * Type: `int`  
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]: * Default value: `0`  
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]: * Suggested options: `0`, `12`, `16`, `32`  
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]: * Categories: `CREATIVE`  
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]: * Additional notes:  
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]:   * You must choose a value from 0 (use server settings) to 32  
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]:   
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]: ## xpNoCooldown
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]: Players absorb XP instantly, without delay  
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]: * Type: `boolean`  
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]: * Default value: `false`  
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]: * Required options: `true`, `false`  
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]: * Categories: `CREATIVE`  
-[16:16:55] [main/INFO] (Minecraft) [STDOUT]:   
+## antiCheatDisabled
+Prevents players from rubberbanding when moving too fast  
+... or being kicked out for 'flying'  
+Puts more trust in clients positioning  
+Increases player allowed mining distance to 32 blocks  
+* Type: `boolean`  
+* Default value: `false`  
+* Required options: `true`, `false`  
+* Categories: `CREATIVE`, `SURVIVAL`  
+  
+## carpets
+Placing carpets may issue carpet commands for non-op players  
+* Type: `boolean`  
+* Default value: `false`  
+* Required options: `true`, `false`  
+* Categories: `SURVIVAL`  
+  
+## chainStone
+Chains will stick to each other on the long ends  
+and will stick to other blocks that connect to them directly.  
+With stick_to_all: it will stick even if not visually connected  
+* Type: `String`  
+* Default value: `false`  
+* Required options: `true`, `false`, `stick_to_all`  
+* Categories: `EXPERIMENTAL`, `FEATURE`  
+  
+## cleanLogs
+Removes abnoxious messages from the logs  
+Doesn't display 'Maximum sound pool size 247 reached'  
+Which is normal with decent farms and contraptions  
+* Type: `boolean`  
+* Default value: `false`  
+* Required options: `true`, `false`  
+* Categories: `SURVIVAL`, `CLIENT`  
+* Additional notes:  
+  * Its a client command so can be issued and potentially be effective when connecting to non-carpet/vanilla servers. In these situations (on vanilla servers) it will only affect the executing player, so each player needs to type it separately for the desired effect  
+  
+## combineXPOrbs
+XP orbs combine with other into bigger orbs  
+* Type: `boolean`  
+* Default value: `false`  
+* Required options: `true`, `false`  
+* Categories: `FEATURE`  
+  
+## commandDistance
+Enables /distance command to measure in game distance between points  
+Also enables brown carpet placement action if 'carpets' rule is turned on as well  
+* Type: `String`  
+* Default value: `true`  
+* Suggested options: `true`, `false`, `ops`  
+* Categories: `COMMAND`  
+* Additional notes:  
+  * It has an accompanying command  
+  * Can be limited to 'ops' only, or a custom permission level  
+  
+## commandDraw
+Enables /draw commands  
+... allows for drawing simple shapes or  
+other shapes which are sorta difficult to do normally  
+* Type: `String`  
+* Default value: `ops`  
+* Suggested options: `true`, `false`, `ops`  
+* Categories: `COMMAND`  
+* Additional notes:  
+  * It has an accompanying command  
+  * Can be limited to 'ops' only, or a custom permission level  
+  
+## commandInfo
+Enables /info command for blocks  
+Also enables gray carpet placement action  
+if 'carpets' rule is turned on as well  
+* Type: `String`  
+* Default value: `true`  
+* Suggested options: `true`, `false`, `ops`  
+* Categories: `COMMAND`  
+* Additional notes:  
+  * It has an accompanying command  
+  * Can be limited to 'ops' only, or a custom permission level  
+  
+## commandLog
+Enables /log command to monitor events via chat and overlays  
+* Type: `String`  
+* Default value: `true`  
+* Suggested options: `true`, `false`, `ops`  
+* Categories: `COMMAND`  
+* Additional notes:  
+  * It has an accompanying command  
+  * Can be limited to 'ops' only, or a custom permission level  
+  
+## commandPerimeterInfo
+Enables /perimeterinfo command  
+... that scans the area around the block for potential spawnable spots  
+* Type: `String`  
+* Default value: `true`  
+* Suggested options: `true`, `false`, `ops`  
+* Categories: `COMMAND`  
+* Additional notes:  
+  * It has an accompanying command  
+  * Can be limited to 'ops' only, or a custom permission level  
+  
+## commandPlayer
+Enables /player command to control/spawn players  
+* Type: `String`  
+* Default value: `ops`  
+* Suggested options: `true`, `false`, `ops`  
+* Categories: `COMMAND`  
+* Additional notes:  
+  * It has an accompanying command  
+  * Can be limited to 'ops' only, or a custom permission level  
+  
+## commandProfile
+Enables /profile command to monitor game performance  
+subset of /tick command capabilities  
+* Type: `String`  
+* Default value: `true`  
+* Suggested options: `true`, `false`, `ops`  
+* Categories: `COMMAND`  
+* Additional notes:  
+  * It has an accompanying command  
+  * Can be limited to 'ops' only, or a custom permission level  
+  
+## commandScript
+Enables /script command  
+An in-game scripting API for Scarpet programming language  
+* Type: `String`  
+* Default value: `true`  
+* Suggested options: `true`, `false`, `ops`  
+* Categories: `COMMAND`, `SCARPET`  
+* Additional notes:  
+  * It has an accompanying command  
+  * Can be limited to 'ops' only, or a custom permission level  
+  
+## commandScriptACE
+Enables restrictions for arbitrary code execution with scarpet  
+Users that don't have this permission level  
+won't be able to load apps or /script run  
+* Type: `String`  
+* Default value: `ops`  
+* Suggested options: `true`, `false`, `ops`  
+* Categories: `COMMAND`, `SCARPET`  
+* Additional notes:  
+  * Also controls permission level of commands executed via `run()`  
+  * It has an accompanying command  
+  * Can be limited to 'ops' only, or a custom permission level  
+  
+## commandSpawn
+Enables /spawn command for spawn tracking  
+* Type: `String`  
+* Default value: `ops`  
+* Suggested options: `true`, `false`, `ops`  
+* Categories: `COMMAND`  
+* Additional notes:  
+  * It has an accompanying command  
+  * Can be limited to 'ops' only, or a custom permission level  
+  
+## commandTick
+Enables /tick command to control game clocks  
+* Type: `String`  
+* Default value: `ops`  
+* Suggested options: `true`, `false`, `ops`  
+* Categories: `COMMAND`  
+* Additional notes:  
+  * It has an accompanying command  
+  * Can be limited to 'ops' only, or a custom permission level  
+  
+## commandTrackAI
+Allows to track mobs AI via /track command  
+* Type: `String`  
+* Default value: `ops`  
+* Suggested options: `true`, `false`, `ops`  
+* Categories: `COMMAND`  
+* Additional notes:  
+  * It has an accompanying command  
+  * Can be limited to 'ops' only, or a custom permission level  
+  
+## creativeFlyDrag
+Creative air drag  
+Increased drag will slow down your flight  
+So need to adjust speed accordingly  
+With 1.0 drag, using speed of 11 seems to matching vanilla speeds.  
+Purely client side setting, meaning that  
+having it set on the decicated server has no effect  
+but this also means it will work on vanilla servers as well  
+* Type: `double`  
+* Default value: `0.09`  
+* Required options:   
+* Categories: `CREATIVE`, `CLIENT`  
+* Additional notes:  
+  * Must be between 0 and 1  
+  * Its a client command so can be issued and potentially be effective when connecting to non-carpet/vanilla servers. In these situations (on vanilla servers) it will only affect the executing player, so each player needs to type it separately for the desired effect  
+  
+## creativeFlySpeed
+Creative flying speed multiplier  
+Purely client side setting, meaning that  
+having it set on the decicated server has no effect  
+but this also means it will work on vanilla servers as well  
+* Type: `double`  
+* Default value: `1.0`  
+* Required options:   
+* Categories: `CREATIVE`, `CLIENT`  
+* Additional notes:  
+  * Must be a positive number  
+  * Its a client command so can be issued and potentially be effective when connecting to non-carpet/vanilla servers. In these situations (on vanilla servers) it will only affect the executing player, so each player needs to type it separately for the desired effect  
+  
+## creativeNoClip
+Creative No Clip  
+On servers it needs to be set on both   
+client and server to function properly.  
+Has no effect when set on the server only  
+Can allow to phase through walls  
+if only set on the carpet client side  
+but requires some trapdoor magic to  
+allow the player to enter blocks  
+* Type: `boolean`  
+* Default value: `false`  
+* Required options: `true`, `false`  
+* Categories: `CREATIVE`, `CLIENT`  
+* Additional notes:  
+  * Its a client command so can be issued and potentially be effective when connecting to non-carpet/vanilla servers. In these situations (on vanilla servers) it will only affect the executing player, so each player needs to type it separately for the desired effect  
+  
+## ctrlQCraftingFix
+Dropping entire stacks works also from on the crafting UI result slot  
+* Type: `boolean`  
+* Default value: `false`  
+* Required options: `true`, `false`  
+* Categories: `BUGFIX`, `SURVIVAL`  
+  
+## customMOTD
+Sets a different motd message on client trying to connect to the server  
+use '_' to use the startup setting from server.properties  
+* Type: `String`  
+* Default value: `_`  
+* Suggested options: `_`  
+* Categories: `CREATIVE`  
+  
+## defaultLoggers
+sets these loggers in their default configurations for all new players  
+use csv, like 'tps,mobcaps' for multiple loggers, none for nothing  
+* Type: `String`  
+* Default value: `none`  
+* Suggested options: `none`, `tps`, `mobcaps,tps`  
+* Categories: `CREATIVE`, `SURVIVAL`  
+  
+## desertShrubs
+Saplings turn into dead shrubs in hot climates and no water access  
+* Type: `boolean`  
+* Default value: `false`  
+* Required options: `true`, `false`  
+* Categories: `FEATURE`  
+  
+## explosionNoBlockDamage
+Explosions won't destroy blocks  
+* Type: `boolean`  
+* Default value: `false`  
+* Required options: `true`, `false`  
+* Categories: `CREATIVE`, `TNT`  
+  
+## extremeBehaviours
+Edge cases are as frequent as common cases, for testing only!!  
+Velocities of items from dispensers, blaze projectiles, fireworks   
+Directions of fireballs, wither skulls, fishing bobbers,   
+items dropped from blocks and inventories, llamas spit, triggered trap horses  
+Damage dealt with projectiles  
+Blaze aggro sensitivity  
+Mobs spawned follow range  
+* Type: `boolean`  
+* Default value: `false`  
+* Required options: `true`, `false`  
+* Categories: `CREATIVE`  
+  
+## fillLimit
+Customizable fill/clone volume limit  
+* Type: `int`  
+* Default value: `32768`  
+* Suggested options: `32768`, `250000`, `1000000`  
+* Categories: `CREATIVE`  
+* Additional notes:  
+  * You must choose a value from 1 to 20M  
+  
+## fillUpdates
+fill/clone/setblock and structure blocks cause block updates  
+* Type: `boolean`  
+* Default value: `true`  
+* Required options: `true`, `false`  
+* Categories: `CREATIVE`  
+  
+## flatWorldStructureSpawning
+Allows structure mobs to spawn in flat worlds  
+* Type: `boolean`  
+* Default value: `false`  
+* Required options: `true`, `false`  
+* Categories: `EXPERIMENTAL`, `CREATIVE`  
+  
+## flippinCactus
+Players can flip and rotate blocks when holding cactus  
+Doesn't cause block updates when rotated/flipped  
+Applies to pistons, observers, droppers, repeaters, stairs, glazed terracotta etc...  
+* Type: `boolean`  
+* Default value: `false`  
+* Required options: `true`, `false`  
+* Categories: `CREATIVE`, `SURVIVAL`, `FEATURE`  
+  
+## fogOff
+Removes fog from client in the nether and the end  
+Improves visibility, but looks weird  
+* Type: `boolean`  
+* Default value: `false`  
+* Required options: `true`, `false`  
+* Categories: `CLIENT`  
+* Additional notes:  
+  * Its a client command so can be issued and potentially be effective when connecting to non-carpet/vanilla servers. In these situations (on vanilla servers) it will only affect the executing player, so each player needs to type it separately for the desired effect  
+  
+## forceloadLimit
+Customizable forceload chunk limit  
+* Type: `int`  
+* Default value: `256`  
+* Suggested options: `256`  
+* Categories: `CREATIVE`  
+* Additional notes:  
+  * You must choose a value from 1 to 20M  
+  
+## hardcodeTNTangle
+Sets the horizontal random angle on TNT for debugging of TNT contraptions  
+Set to -1 for default behavior  
+* Type: `double`  
+* Default value: `-1.0`  
+* Suggested options: `-1`  
+* Categories: `TNT`  
+* Additional notes:  
+  * Must be between 0 and 2pi, or -1  
+  
+## hopperCounters
+hoppers pointing to wool will count items passing through them  
+Enables /counter command, and actions while placing red and green carpets on wool blocks  
+Use /counter <color?> reset to reset the counter, and /counter <color?> to query  
+In survival, place green carpet on same color wool to query, red to reset the counters  
+Counters are global and shared between players, 16 channels available  
+Items counted are destroyed, count up to one stack per tick per hopper  
+* Type: `boolean`  
+* Default value: `false`  
+* Required options: `true`, `false`  
+* Categories: `COMMAND`, `CREATIVE`, `FEATURE`  
+* Additional notes:  
+  * It has an accompanying command  
+  
+## huskSpawningInTemples
+Only husks spawn in desert temples  
+* Type: `boolean`  
+* Default value: `false`  
+* Required options: `true`, `false`  
+* Categories: `FEATURE`  
+  
+## interactionUpdates
+placing blocks cause block updates  
+* Type: `boolean`  
+* Default value: `true`  
+* Required options: `true`, `false`  
+* Categories: `CREATIVE`  
+  
+## lagFreeSpawning
+Spawning requires much less CPU and Memory  
+* Type: `boolean`  
+* Default value: `false`  
+* Required options: `true`, `false`  
+* Categories: `OPTIMIZATION`  
+  
+## language
+sets the language for carpet  
+* Type: `String`  
+* Default value: `none`  
+* Suggested options: `none`, `zh_cn`, `zh_tw`  
+* Categories: `FEATURE`  
+  
+## leadFix
+Fixes leads breaking/becoming invisible in unloaded chunks  
+You may still get visibly broken leash links on the client side, but server side the link is still there.  
+* Type: `boolean`  
+* Default value: `false`  
+* Required options: `true`, `false`  
+* Categories: `BUGFIX`  
+  
+## lightEngineMaxBatchSize
+Changes maximum light tasks batch size  
+Allows for a higher light suppression tolerance  
+setting it to 5 - Default limit defined by the game  
+* Type: `int`  
+* Default value: `5`  
+* Suggested options: `5`, `50`, `100`, `200`  
+* Categories: `EXPERIMENTAL`, `OPTIMIZATION`  
+  
+## maxEntityCollisions
+Customizable maximal entity collision limits, 0 for no limits  
+* Type: `int`  
+* Default value: `0`  
+* Suggested options: `0`, `1`, `20`  
+* Categories: `OPTIMIZATION`  
+* Additional notes:  
+  * Must be a positive number  
+  
+## mergeTNT
+Merges stationary primed TNT entities  
+* Type: `boolean`  
+* Default value: `false`  
+* Required options: `true`, `false`  
+* Categories: `TNT`  
+  
+## missingTools
+Glass can be broken faster with pickaxes  
+* Type: `boolean`  
+* Default value: `false`  
+* Required options: `true`, `false`  
+* Categories: `SURVIVAL`  
+  
+## movableBlockEntities
+Pistons can push block entities, like hoppers, chests etc.  
+* Type: `boolean`  
+* Default value: `false`  
+* Required options: `true`, `false`  
+* Categories: `EXPERIMENTAL`, `FEATURE`  
+  
+## onePlayerSleeping
+One player is required on the server to cause night to pass  
+* Type: `boolean`  
+* Default value: `false`  
+* Required options: `true`, `false`  
+* Categories: `SURVIVAL`  
+  
+## optimizedTNT
+TNT causes less lag when exploding in the same spot and in liquids  
+* Type: `boolean`  
+* Default value: `false`  
+* Required options: `true`, `false`  
+* Categories: `TNT`  
+  
+## persistentParrots
+Parrots don't get of your shoulders until you receive proper damage  
+* Type: `boolean`  
+* Default value: `false`  
+* Required options: `true`, `false`  
+* Categories: `SURVIVAL`, `FEATURE`  
+  
+## piglinsSpawningInBastions
+Piglins will respawn in bastion remnants  
+Includes piglins, brutes, and a few hoglins  
+* Type: `boolean`  
+* Default value: `false`  
+* Required options: `true`, `false`  
+* Categories: `FEATURE`  
+  
+## placementRotationFix
+fixes block placement rotation issue when player rotates quickly while placing blocks  
+* Type: `boolean`  
+* Default value: `false`  
+* Required options: `true`, `false`  
+* Categories: `BUGFIX`  
+  
+## portalCreativeDelay
+Amount of delay ticks to use a nether portal in creative  
+* Type: `int`  
+* Default value: `1`  
+* Suggested options: `1`, `40`, `80`, `72000`  
+* Categories: `CREATIVE`  
+* Additional notes:  
+  * You must choose a value from 1 to 72000  
+  
+## portalSurvivalDelay
+Amount of delay ticks to use a nether portal in survival  
+* Type: `int`  
+* Default value: `80`  
+* Suggested options: `1`, `40`, `80`, `72000`  
+* Categories: `SURVIVAL`  
+* Additional notes:  
+  * You must choose a value from 1 to 72000  
+  
+## pushLimit
+Customizable piston push limit  
+* Type: `int`  
+* Default value: `12`  
+* Suggested options: `10`, `12`, `14`, `100`  
+* Categories: `CREATIVE`  
+* Additional notes:  
+  * You must choose a value from 1 to 1024  
+  
+## quasiConnectivity
+Pistons, droppers and dispensers react if block above them is powered  
+* Type: `boolean`  
+* Default value: `true`  
+* Required options: `true`, `false`  
+* Categories: `CREATIVE`  
+  
+## railPowerLimit
+Customizable powered rail power range  
+* Type: `int`  
+* Default value: `9`  
+* Suggested options: `9`, `15`, `30`  
+* Categories: `CREATIVE`  
+* Additional notes:  
+  * You must choose a value from 1 to 1024  
+  
+## renewableBlackstone
+Nether basalt generator without soul sand below   
+  .. will convert into blackstone instead  
+* Type: `boolean`  
+* Default value: `false`  
+* Required options: `true`, `false`  
+* Categories: `FEATURE`  
+  
+## renewableCoral
+Coral structures will grow with bonemeal from coral plants  
+* Type: `boolean`  
+* Default value: `false`  
+* Required options: `true`, `false`  
+* Categories: `FEATURE`  
+  
+## renewableSponges
+Guardians turn into Elder Guardian when struck by lightning  
+* Type: `boolean`  
+* Default value: `false`  
+* Required options: `true`, `false`  
+* Categories: `FEATURE`  
+  
+## rotatorBlock
+Cactus in dispensers rotates blocks.  
+Rotates block anti-clockwise if possible  
+* Type: `boolean`  
+* Default value: `false`  
+* Required options: `true`, `false`  
+* Categories: `FEATURE`, `DISPENSER`  
+  
+## scriptsAutoload
+Scarpet script from world files will autoload on server/world start   
+if /script is enabled  
+* Type: `boolean`  
+* Default value: `true`  
+* Required options: `true`, `false`  
+* Categories: `SCARPET`  
+  
+## shulkerSpawningInEndCities
+Shulkers will respawn in end cities  
+* Type: `boolean`  
+* Default value: `false`  
+* Required options: `true`, `false`  
+* Categories: `FEATURE`  
+  
+## silverFishDropGravel
+Silverfish drop a gravel item when breaking out of a block  
+* Type: `boolean`  
+* Default value: `false`  
+* Required options: `true`, `false`  
+* Categories: `FEATURE`  
+  
+## smoothClientAnimations
+smooth client animations with low tps settings  
+works only in SP, and will slow down players  
+* Type: `boolean`  
+* Default value: `false`  
+* Required options: `true`, `false`  
+* Categories: `CREATIVE`, `SURVIVAL`, `CLIENT`  
+* Additional notes:  
+  * Its a client command so can be issued and potentially be effective when connecting to non-carpet/vanilla servers. In these situations (on vanilla servers) it will only affect the executing player, so each player needs to type it separately for the desired effect  
+  
+## spawnChunksSize
+Changes size of spawn chunks  
+Defines new radius  
+setting it to 0 - disables spawn chunks  
+* Type: `int`  
+* Default value: `11`  
+* Suggested options: `0`, `11`  
+* Categories: `CREATIVE`  
+  
+## stackableShulkerBoxes
+Empty shulker boxes can stack to 64 when dropped on the ground  
+To move them around between inventories, use shift click to move entire stacks  
+* Type: `boolean`  
+* Default value: `false`  
+* Required options: `true`, `false`  
+* Categories: `SURVIVAL`, `FEATURE`  
+  
+## structureBlockIgnored
+Changes the block ignored by the Structure Block  
+* Type: `String`  
+* Default value: `minecraft:structure_void`  
+* Suggested options: `minecraft:structure_void`, `minecraft:air`  
+* Categories: `CREATIVE`  
+  
+## structureBlockLimit
+Customizable structure block limit of each axis  
+WARNING: Needs to be permanent for correct loading.  
+Setting 'structureBlockIgnored' to air is recommended  
+when saving massive structures.  
+Required on client of player editing the Structure Block.  
+'structureBlockOutlineDistance' may be required for  
+correct rendering of long structures.  
+* Type: `int`  
+* Default value: `48`  
+* Suggested options: `48`, `96`, `192`, `256`  
+* Categories: `CREATIVE`, `CLIENT`  
+* Additional notes:  
+  * You have to choose a value greater or equal to 48  
+  * Its a client command so can be issued and potentially be effective when connecting to non-carpet/vanilla servers. In these situations (on vanilla servers) it will only affect the executing player, so each player needs to type it separately for the desired effect  
+  
+## structureBlockOutlineDistance
+Customizable Structure Block outline render distance  
+Required on client to work properly  
+* Type: `double`  
+* Default value: `96.0`  
+* Suggested options: `96`, `192`, `2048`  
+* Categories: `CREATIVE`, `CLIENT`  
+* Additional notes:  
+  * Must be a positive number  
+  * Its a client command so can be issued and potentially be effective when connecting to non-carpet/vanilla servers. In these situations (on vanilla servers) it will only affect the executing player, so each player needs to type it separately for the desired effect  
+  
+## summonNaturalLightning
+summoning a lightning bolt has all the side effects of natural lightning  
+* Type: `boolean`  
+* Default value: `false`  
+* Required options: `true`, `false`  
+* Categories: `CREATIVE`  
+  
+## superSecretSetting
+Gbhs sgnf sadsgras fhskdpri!!!  
+* Type: `boolean`  
+* Default value: `false`  
+* Required options: `true`, `false`  
+* Categories: `EXPERIMENTAL`  
+  
+## tntDoNotUpdate
+TNT doesn't update when placed against a power source  
+* Type: `boolean`  
+* Default value: `false`  
+* Required options: `true`, `false`  
+* Categories: `CREATIVE`, `TNT`  
+  
+## tntPrimerMomentumRemoved
+Removes random TNT momentum when primed  
+* Type: `boolean`  
+* Default value: `false`  
+* Required options: `true`, `false`  
+* Categories: `CREATIVE`, `TNT`  
+  
+## tntRandomRange
+Sets the tnt random explosion range to a fixed value  
+Set to -1 for default behavior  
+* Type: `double`  
+* Default value: `-1.0`  
+* Suggested options: `-1`  
+* Categories: `TNT`  
+* Additional notes:  
+  * optimizedTNT must be enabled  
+  * Cannot be negative, except for -1  
+  
+## viewDistance
+Changes the view distance of the server.  
+Set to 0 to not override the value in server settings.  
+* Type: `int`  
+* Default value: `0`  
+* Suggested options: `0`, `12`, `16`, `32`  
+* Categories: `CREATIVE`  
+* Additional notes:  
+  * You must choose a value from 0 (use server settings) to 32  
+  
+## xpNoCooldown
+Players absorb XP instantly, without delay  
+* Type: `boolean`  
+* Default value: `false`  
+* Required options: `true`, `false`  
+* Categories: `CREATIVE`  
+  
 
 
