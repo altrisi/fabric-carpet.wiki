@@ -134,15 +134,16 @@ An in-game scripting API for Scarpet programming language
 ## commandScriptACE
 Enables restrictions for arbitrary code execution with scarpet  
 Users that don't have this permission level  
-won't be able to load apps or /script run  
+won't be able to load apps or /script run.  
+It is also the permission level apps will  
+have when running commands with run()  
 * Type: `String`  
 * Default value: `ops`  
-* Suggested options: `true`, `false`, `ops`  
-* Categories: `COMMAND`, `SCARPET`  
+* Required options:   
+* Categories: `SCARPET`  
 * Additional notes:  
-  * Also controls permission level of commands executed via `run()`  
-  * It has an accompanying command  
   * Can be limited to 'ops' only, or a custom permission level  
+  * When changing the rule, you must at least have the permission level you are trying to give it  
   
 ## commandSpawn
 Enables /spawn command for spawn tracking  
@@ -389,6 +390,15 @@ setting it to 5 - Default limit defined by the game
 * Suggested options: `5`, `50`, `100`, `200`  
 * Categories: `EXPERIMENTAL`, `OPTIMIZATION`  
   
+## lightningKillsDropsFix
+Lightning kills the items that drop when lightning kills an entity  
+Setting to true will prevent lightning from killing drops  
+Fixes [MC-206922](https://bugs.mojang.com/browse/MC-206922).  
+* Type: `boolean`  
+* Default value: `false`  
+* Required options: `true`, `false`  
+* Categories: `BUGFIX`  
+  
 ## maxEntityCollisions
 Customizable maximal entity collision limits, 0 for no limits  
 * Type: `int`  
@@ -447,6 +457,15 @@ Includes piglins, brutes, and a few hoglins
 * Default value: `false`  
 * Required options: `true`, `false`  
 * Categories: `FEATURE`  
+  
+## pingPlayerListLimit
+Customizable server list ping (Multiplayer menu) playerlist sample limit  
+* Type: `int`  
+* Default value: `12`  
+* Suggested options: `0`, `12`, `20`, `40`  
+* Categories: `CREATIVE`  
+* Additional notes:  
+  * Must be a positive number  
   
 ## placementRotationFix
 fixes block placement rotation issue when player rotates quickly while placing blocks  
@@ -536,6 +555,20 @@ if /script is enabled
 * Required options: `true`, `false`  
 * Categories: `SCARPET`  
   
+## scriptsDebugging
+Enables scripts debugging messages in system log  
+* Type: `boolean`  
+* Default value: `false`  
+* Required options: `true`, `false`  
+* Categories: `SCARPET`  
+  
+## scriptsOptimization
+Enables scripts optimization  
+* Type: `boolean`  
+* Default value: `true`  
+* Required options: `true`, `false`  
+* Categories: `SCARPET`  
+  
 ## shulkerSpawningInEndCities
 Shulkers will respawn in end cities  
 * Type: `boolean`  
@@ -595,10 +628,9 @@ correct rendering of long structures.
 * Type: `int`  
 * Default value: `48`  
 * Suggested options: `48`, `96`, `192`, `256`  
-* Categories: `CREATIVE`, `CLIENT`  
+* Categories: `CREATIVE`  
 * Additional notes:  
   * You have to choose a value greater or equal to 48  
-  * Its a client command so can be issued and potentially be effective when connecting to non-carpet/vanilla servers. In these situations (on vanilla servers) it will only affect the executing player, so each player needs to type it separately for the desired effect  
   
 ## structureBlockOutlineDistance
 Customizable Structure Block outline render distance  
