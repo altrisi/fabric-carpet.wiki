@@ -1,4 +1,13 @@
 # Carpet Mod Settings
+## allowSpawningOfflinePlayers
+Spawn offline players in online mode if online-mode player with specified name does not exist  
+* Type: `boolean`  
+* Default value: `true`  
+* Required options: `true`, `false`  
+* Categories: `COMMAND`  
+* Additional notes:  
+  * It has an accompanying command  
+  
 ## antiCheatDisabled
 Prevents players from rubberbanding when moving too fast  
 ... or being kicked out for 'flying'  
@@ -8,6 +17,15 @@ Increases player allowed mining distance to 32 blocks
 * Default value: `false`  
 * Required options: `true`, `false`  
 * Categories: `CREATIVE`, `SURVIVAL`  
+  
+## carpetCommandPermissionLevel
+Carpet command permission level. Can only be set via .conf file  
+* Type: `String`  
+* Default value: `ops`  
+* Required options: `ops`, `2`, `4`  
+* Categories: `CREATIVE`  
+* Additional notes:  
+  * This setting can only be set by admins with op level 4  
   
 ## carpets
 Placing carpets may issue carpet commands for non-op players  
@@ -35,13 +53,6 @@ Which is normal with decent farms and contraptions
 * Categories: `SURVIVAL`, `CLIENT`  
 * Additional notes:  
   * Its a client command so can be issued and potentially be effective when connecting to non-carpet/vanilla servers. In these situations (on vanilla servers) it will only affect the executing player, so each player needs to type it separately for the desired effect  
-  
-## combineXPOrbs
-XP orbs combine with other into bigger orbs  
-* Type: `boolean`  
-* Default value: `false`  
-* Required options: `true`, `false`  
-* Categories: `FEATURE`  
   
 ## commandDistance
 Enables /distance command to measure in game distance between points  
@@ -139,7 +150,7 @@ It is also the permission level apps will
 have when running commands with run()  
 * Type: `String`  
 * Default value: `ops`  
-* Required options:   
+* Required options: `ops`, `0`, `1`, `2`, `3`, `4`  
 * Categories: `SCARPET`  
 * Additional notes:  
   * Can be limited to 'ops' only, or a custom permission level  
@@ -185,7 +196,6 @@ having it set on the decicated server has no effect
 but this also means it will work on vanilla servers as well  
 * Type: `double`  
 * Default value: `0.09`  
-* Required options:   
 * Categories: `CREATIVE`, `CLIENT`  
 * Additional notes:  
   * Must be between 0 and 1  
@@ -198,7 +208,6 @@ having it set on the decicated server has no effect
 but this also means it will work on vanilla servers as well  
 * Type: `double`  
 * Default value: `1.0`  
-* Required options:   
 * Categories: `CREATIVE`, `CLIENT`  
 * Additional notes:  
   * Must be a positive number  
@@ -269,6 +278,16 @@ Mobs spawned follow range
 * Default value: `false`  
 * Required options: `true`, `false`  
 * Categories: `CREATIVE`  
+  
+## fastRedstoneDust
+Lag optimizations for redstone dust  
+by Theosib  
+.. also fixes some locational behaviours or vanilla redstone MC-11193  
+so behaviour of locational vanilla contraptions is not guaranteed  
+* Type: `boolean`  
+* Default value: `false`  
+* Required options: `true`, `false`  
+* Categories: `EXPERIMENTAL`, `OPTIMIZATION`  
   
 ## fillLimit
 Customizable fill/clone volume limit  
@@ -399,6 +418,13 @@ Fixes [MC-206922](https://bugs.mojang.com/browse/MC-206922).
 * Required options: `true`, `false`  
 * Categories: `BUGFIX`  
   
+## liquidDamageDisabled
+Disables breaking of blocks caused by flowing liquids  
+* Type: `boolean`  
+* Default value: `false`  
+* Required options: `true`, `false`  
+* Categories: `CREATIVE`  
+  
 ## maxEntityCollisions
 Customizable maximal entity collision limits, 0 for no limits  
 * Type: `int`  
@@ -422,6 +448,15 @@ Glass can be broken faster with pickaxes
 * Required options: `true`, `false`  
 * Categories: `SURVIVAL`  
   
+## movableAmethyst
+Allows Budding Amethyst blocks to be moved  
+Allow for them to be moved by pistons  
+as well as adds extra drop when mining with silk touch pickaxe  
+* Type: `boolean`  
+* Default value: `false`  
+* Required options: `true`, `false`  
+* Categories: `FEATURE`  
+  
 ## movableBlockEntities
 Pistons can push block entities, like hoppers, chests etc.  
 * Type: `boolean`  
@@ -429,19 +464,19 @@ Pistons can push block entities, like hoppers, chests etc.
 * Required options: `true`, `false`  
 * Categories: `EXPERIMENTAL`, `FEATURE`  
   
-## onePlayerSleeping
-One player is required on the server to cause night to pass  
-* Type: `boolean`  
-* Default value: `false`  
-* Required options: `true`, `false`  
-* Categories: `SURVIVAL`  
-  
 ## optimizedTNT
 TNT causes less lag when exploding in the same spot and in liquids  
 * Type: `boolean`  
 * Default value: `false`  
 * Required options: `true`, `false`  
 * Categories: `TNT`  
+  
+## perfPermissionLevel
+Required permission level for /perf command  
+* Type: `int`  
+* Default value: `4`  
+* Required options: `2`, `4`  
+* Categories: `CREATIVE`  
   
 ## persistentParrots
 Parrots don't get of your shoulders until you receive proper damage  
@@ -527,6 +562,15 @@ Nether basalt generator without soul sand below
   
 ## renewableCoral
 Coral structures will grow with bonemeal from coral plants  
+Expanded also allows growing from coral fans for sustainable farming outside of warm oceans  
+* Type: `RenewableCoralMode`  
+* Default value: `false`  
+* Required options: `false`, `expanded`, `true`  
+* Categories: `FEATURE`  
+  
+## renewableDeepslate
+Lava and water generate deepslate and cobbled deepslate instead below Y16  
+This rule may change Y value to 0 with 1.18  
 * Type: `boolean`  
 * Default value: `false`  
 * Required options: `true`, `false`  
@@ -546,6 +590,17 @@ Rotates block anti-clockwise if possible
 * Default value: `false`  
 * Required options: `true`, `false`  
 * Categories: `FEATURE`, `DISPENSER`  
+  
+## scriptsAppStore
+Location of the online repository of scarpet apps  
+set to 'none' to disable.  
+Point to any github repo with scarpet apps  
+using <user>/<repo>/contents/<path...>  
+* Type: `String`  
+* Default value: `gnembon/scarpet/contents/programs`  
+* Categories: `SCARPET`  
+* Additional notes:  
+  * Appstore link should point to a valid github repository  
   
 ## scriptsAutoload
 Scarpet script from world files will autoload on server/world start   
@@ -604,7 +659,7 @@ setting it to 0 - disables spawn chunks
   
 ## stackableShulkerBoxes
 Empty shulker boxes can stack to 64 when dropped on the ground  
-To move them around between inventories, use shift click to move entire stacks  
+.. or when manipulated inside the inventories  
 * Type: `boolean`  
 * Default value: `false`  
 * Required options: `true`, `false`  
@@ -635,8 +690,8 @@ correct rendering of long structures.
 ## structureBlockOutlineDistance
 Customizable Structure Block outline render distance  
 Required on client to work properly  
-* Type: `double`  
-* Default value: `96.0`  
+* Type: `int`  
+* Default value: `96`  
 * Suggested options: `96`, `192`, `2048`  
 * Categories: `CREATIVE`, `CLIENT`  
 * Additional notes:  
@@ -682,6 +737,24 @@ Set to -1 for default behavior
   * optimizedTNT must be enabled  
   * Cannot be negative, except for -1  
   
+## updateSuppressionBlock
+Placing an activator rail on top of a barrier block will update suppress when the rail turns off.  
+Entering an integer will make the update suppression block auto-reset  
+Integer entered is the delay in ticks for it to reset  
+* Type: `String`  
+* Default value: `false`  
+* Suggested options: `false`, `true`, `1`, `6`  
+* Categories: `CREATIVE`, `EXTRAS`  
+* Additional notes:  
+  * Cannot be negative, can be true, false, or # > 0  
+  
+## updateSuppressionCrashFix
+Fixes update suppression causing server crashes.  
+* Type: `boolean`  
+* Default value: `false`  
+* Required options: `true`, `false`  
+* Categories: `BUGFIX`  
+  
 ## viewDistance
 Changes the view distance of the server.  
 Set to 0 to not override the value in server settings.  
@@ -699,5 +772,6 @@ Players absorb XP instantly, without delay
 * Required options: `true`, `false`  
 * Categories: `CREATIVE`  
   
+Deprecated Loom APIs were used in this build, making it incompatible with future versions of Loom. Use Gradle warning modes to control the verbosity of the warnings.
 
 
