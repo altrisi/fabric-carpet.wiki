@@ -229,6 +229,14 @@ allow the player to enter blocks
 * Additional notes:  
   * Its a client command so can be issued and potentially be effective when connecting to non-carpet/vanilla servers. In these situations (on vanilla servers) it will only affect the executing player, so each player needs to type it separately for the desired effect  
   
+## creativePlayersLoadChunks
+Creative players load chunks, or they don't! Just like spectators!  
+Toggling behaves exactly as if the player is in spectator mode and toggling the gamerule spectatorsGenerateChunks.  
+* Type: `boolean`  
+* Default value: `true`  
+* Required options: `true`, `false`  
+* Categories: `CREATIVE`, `FEATURE`  
+  
 ## ctrlQCraftingFix
 Dropping entire stacks works also from on the crafting UI result slot  
 * Type: `boolean`  
@@ -265,19 +273,6 @@ Explosions won't destroy blocks
 * Default value: `false`  
 * Required options: `true`, `false`  
 * Categories: `CREATIVE`, `TNT`  
-  
-## extremeBehaviours
-Edge cases are as frequent as common cases, for testing only!!  
-Velocities of items from dispensers, blaze projectiles, fireworks   
-Directions of fireballs, wither skulls, fishing bobbers,   
-items dropped from blocks and inventories, llamas spit, triggered trap horses  
-Damage dealt with projectiles  
-Blaze aggro sensitivity  
-Mobs spawned follow range  
-* Type: `boolean`  
-* Default value: `false`  
-* Required options: `true`, `false`  
-* Categories: `CREATIVE`  
   
 ## fastRedstoneDust
 Lag optimizations for redstone dust  
@@ -447,6 +442,13 @@ Glass can be broken faster with pickaxes
 * Default value: `false`  
 * Required options: `true`, `false`  
 * Categories: `SURVIVAL`  
+  
+## moreBlueSkulls
+Increases for testing purposes number of blue skulls shot by the wither  
+* Type: `boolean`  
+* Default value: `false`  
+* Required options: `true`, `false`  
+* Categories: `CREATIVE`  
   
 ## movableAmethyst
 Allows Budding Amethyst blocks to be moved  
@@ -624,6 +626,15 @@ Enables scripts optimization
 * Required options: `true`, `false`  
 * Categories: `SCARPET`  
   
+## sculkSensorRange
+Customizable sculk sensor range  
+* Type: `int`  
+* Default value: `8`  
+* Suggested options: `8`, `16`, `32`  
+* Categories: `CREATIVE`  
+* Additional notes:  
+  * You must choose a value from 1 to 1024  
+  
 ## shulkerSpawningInEndCities
 Shulkers will respawn in end cities  
 * Type: `boolean`  
@@ -637,6 +648,16 @@ Silverfish drop a gravel item when breaking out of a block
 * Default value: `false`  
 * Required options: `true`, `false`  
 * Categories: `FEATURE`  
+  
+## simulationDistance
+Changes the simulation distance of the server.  
+Set to 0 to not override the value in server settings.  
+* Type: `int`  
+* Default value: `0`  
+* Suggested options: `0`, `12`, `16`, `32`  
+* Categories: `CREATIVE`  
+* Additional notes:  
+  * You must choose a value from 0 (use server settings) to 32  
   
 ## smoothClientAnimations
 smooth client animations with low tps settings  
@@ -658,12 +679,14 @@ setting it to 0 - disables spawn chunks
 * Categories: `CREATIVE`  
   
 ## stackableShulkerBoxes
-Empty shulker boxes can stack to 64 when dropped on the ground  
+Empty shulker boxes can stack when thrown on the ground.  
 .. or when manipulated inside the inventories  
-* Type: `boolean`  
+* Type: `String`  
 * Default value: `false`  
-* Required options: `true`, `false`  
+* Suggested options: `false`, `true`, `16`  
 * Categories: `SURVIVAL`, `FEATURE`  
+* Additional notes:  
+  * Value must either be true, false, or a number between 2-64  
   
 ## structureBlockIgnored
 Changes the block ignored by the Structure Block  
@@ -772,6 +795,5 @@ Players absorb XP instantly, without delay
 * Required options: `true`, `false`  
 * Categories: `CREATIVE`  
   
-Deprecated Loom APIs were used in this build, making it incompatible with future versions of Loom. Use Gradle warning modes to control the verbosity of the warnings.
 
 
