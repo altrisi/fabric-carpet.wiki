@@ -1,9 +1,18 @@
 # Carpet Mod Settings
+## allowListingFakePlayers
+Allows listing fake players on the multiplayer screen  
+* Type: `Boolean`  
+* Default value: `false`  
+* Allowed options: `true`, `false`  
+* Categories: `COMMAND`  
+* Additional notes:  
+  * It has an accompanying command  
+  
 ## allowSpawningOfflinePlayers
 Spawn offline players in online mode if online-mode player with specified name does not exist  
 * Type: `Boolean`  
 * Default value: `true`  
-* Required options: `true`, `false`  
+* Allowed options: `true`, `false`  
 * Categories: `COMMAND`  
 * Additional notes:  
   * It has an accompanying command  
@@ -15,14 +24,14 @@ Puts more trust in clients positioning
 Increases player allowed mining distance to 32 blocks  
 * Type: `Boolean`  
 * Default value: `false`  
-* Required options: `true`, `false`  
+* Allowed options: `true`, `false`  
 * Categories: `CREATIVE`, `SURVIVAL`  
   
 ## carpetCommandPermissionLevel
 Carpet command permission level. Can only be set via .conf file  
 * Type: `String`  
 * Default value: `ops`  
-* Required options: `ops`, `2`, `4`  
+* Allowed options: `ops`, `2`, `4`  
 * Categories: `CREATIVE`  
 * Additional notes:  
   * This setting can only be set by admins with op level 4  
@@ -31,16 +40,16 @@ Carpet command permission level. Can only be set via .conf file
 Placing carpets may issue carpet commands for non-op players  
 * Type: `Boolean`  
 * Default value: `false`  
-* Required options: `true`, `false`  
+* Allowed options: `true`, `false`  
 * Categories: `SURVIVAL`  
   
 ## chainStone
 Chains will stick to each other on the long ends  
 and will stick to other blocks that connect to them directly.  
 With stick_to_all: it will stick even if not visually connected  
-* Type: `String`  
+* Type: `ChainStoneMode`  
 * Default value: `false`  
-* Required options: `true`, `false`, `stick_to_all`  
+* Allowed options: `true`, `false`, `stick_to_all`  
 * Categories: `EXPERIMENTAL`, `FEATURE`  
   
 ## cleanLogs
@@ -49,7 +58,7 @@ Doesn't display 'Maximum sound pool size 247 reached'
 Which is normal with decent farms and contraptions  
 * Type: `Boolean`  
 * Default value: `false`  
-* Required options: `true`, `false`  
+* Allowed options: `true`, `false`  
 * Categories: `SURVIVAL`, `CLIENT`  
 * Additional notes:  
   * Its a client command so can be issued and potentially be effective when connecting to non-carpet/vanilla servers. In these situations (on vanilla servers) it will only affect the executing player, so each player needs to type it separately for the desired effect  
@@ -59,7 +68,7 @@ Enables /distance command to measure in game distance between points
 Also enables brown carpet placement action if 'carpets' rule is turned on as well  
 * Type: `String`  
 * Default value: `true`  
-* Required options: `true`, `false`, `ops`, `0`, `1`, `2`, `3`, `4`  
+* Allowed options: `true`, `false`, `ops`, `0`, `1`, `2`, `3`, `4`  
 * Categories: `COMMAND`  
 * Additional notes:  
   * It has an accompanying command  
@@ -71,7 +80,7 @@ Enables /draw commands
 other shapes which are sorta difficult to do normally  
 * Type: `String`  
 * Default value: `ops`  
-* Required options: `true`, `false`, `ops`, `0`, `1`, `2`, `3`, `4`  
+* Allowed options: `true`, `false`, `ops`, `0`, `1`, `2`, `3`, `4`  
 * Categories: `COMMAND`  
 * Additional notes:  
   * It has an accompanying command  
@@ -83,7 +92,7 @@ Also enables gray carpet placement action
 if 'carpets' rule is turned on as well  
 * Type: `String`  
 * Default value: `true`  
-* Required options: `true`, `false`, `ops`, `0`, `1`, `2`, `3`, `4`  
+* Allowed options: `true`, `false`, `ops`, `0`, `1`, `2`, `3`, `4`  
 * Categories: `COMMAND`  
 * Additional notes:  
   * It has an accompanying command  
@@ -93,7 +102,7 @@ if 'carpets' rule is turned on as well
 Enables /log command to monitor events via chat and overlays  
 * Type: `String`  
 * Default value: `true`  
-* Required options: `true`, `false`, `ops`, `0`, `1`, `2`, `3`, `4`  
+* Allowed options: `true`, `false`, `ops`, `0`, `1`, `2`, `3`, `4`  
 * Categories: `COMMAND`  
 * Additional notes:  
   * It has an accompanying command  
@@ -104,7 +113,7 @@ Enables /perimeterinfo command
 ... that scans the area around the block for potential spawnable spots  
 * Type: `String`  
 * Default value: `true`  
-* Required options: `true`, `false`, `ops`, `0`, `1`, `2`, `3`, `4`  
+* Allowed options: `true`, `false`, `ops`, `0`, `1`, `2`, `3`, `4`  
 * Categories: `COMMAND`  
 * Additional notes:  
   * It has an accompanying command  
@@ -114,7 +123,7 @@ Enables /perimeterinfo command
 Enables /player command to control/spawn players  
 * Type: `String`  
 * Default value: `ops`  
-* Required options: `true`, `false`, `ops`, `0`, `1`, `2`, `3`, `4`  
+* Allowed options: `true`, `false`, `ops`, `0`, `1`, `2`, `3`, `4`  
 * Categories: `COMMAND`  
 * Additional notes:  
   * It has an accompanying command  
@@ -125,7 +134,7 @@ Enables /profile command to monitor game performance
 subset of /tick command capabilities  
 * Type: `String`  
 * Default value: `true`  
-* Required options: `true`, `false`, `ops`, `0`, `1`, `2`, `3`, `4`  
+* Allowed options: `true`, `false`, `ops`, `0`, `1`, `2`, `3`, `4`  
 * Categories: `COMMAND`  
 * Additional notes:  
   * It has an accompanying command  
@@ -136,7 +145,7 @@ Enables /script command
 An in-game scripting API for Scarpet programming language  
 * Type: `String`  
 * Default value: `true`  
-* Required options: `true`, `false`, `ops`, `0`, `1`, `2`, `3`, `4`  
+* Allowed options: `true`, `false`, `ops`, `0`, `1`, `2`, `3`, `4`  
 * Categories: `COMMAND`, `SCARPET`  
 * Additional notes:  
   * It has an accompanying command  
@@ -150,7 +159,7 @@ It is also the permission level apps will
 have when running commands with run()  
 * Type: `String`  
 * Default value: `ops`  
-* Required options: `ops`, `0`, `1`, `2`, `3`, `4`  
+* Allowed options: `ops`, `0`, `1`, `2`, `3`, `4`  
 * Categories: `SCARPET`  
 * Additional notes:  
   * Can be limited to 'ops' only, true/false for everyone/no one, or a custom permission level  
@@ -160,7 +169,7 @@ have when running commands with run()
 Enables /spawn command for spawn tracking  
 * Type: `String`  
 * Default value: `ops`  
-* Required options: `true`, `false`, `ops`, `0`, `1`, `2`, `3`, `4`  
+* Allowed options: `true`, `false`, `ops`, `0`, `1`, `2`, `3`, `4`  
 * Categories: `COMMAND`  
 * Additional notes:  
   * It has an accompanying command  
@@ -170,7 +179,7 @@ Enables /spawn command for spawn tracking
 Enables /tick command to control game clocks  
 * Type: `String`  
 * Default value: `ops`  
-* Required options: `true`, `false`, `ops`, `0`, `1`, `2`, `3`, `4`  
+* Allowed options: `true`, `false`, `ops`, `0`, `1`, `2`, `3`, `4`  
 * Categories: `COMMAND`  
 * Additional notes:  
   * It has an accompanying command  
@@ -180,7 +189,7 @@ Enables /tick command to control game clocks
 Allows to track mobs AI via /track command  
 * Type: `String`  
 * Default value: `ops`  
-* Required options: `true`, `false`, `ops`, `0`, `1`, `2`, `3`, `4`  
+* Allowed options: `true`, `false`, `ops`, `0`, `1`, `2`, `3`, `4`  
 * Categories: `COMMAND`  
 * Additional notes:  
   * It has an accompanying command  
@@ -224,7 +233,7 @@ but requires some trapdoor magic to
 allow the player to enter blocks  
 * Type: `Boolean`  
 * Default value: `false`  
-* Required options: `true`, `false`  
+* Allowed options: `true`, `false`  
 * Categories: `CREATIVE`, `CLIENT`  
 * Additional notes:  
   * Its a client command so can be issued and potentially be effective when connecting to non-carpet/vanilla servers. In these situations (on vanilla servers) it will only affect the executing player, so each player needs to type it separately for the desired effect  
@@ -234,14 +243,14 @@ Creative players load chunks, or they don't! Just like spectators!
 Toggling behaves exactly as if the player is in spectator mode and toggling the gamerule spectatorsGenerateChunks.  
 * Type: `Boolean`  
 * Default value: `true`  
-* Required options: `true`, `false`  
+* Allowed options: `true`, `false`  
 * Categories: `CREATIVE`, `FEATURE`  
   
 ## ctrlQCraftingFix
 Dropping entire stacks works also from on the crafting UI result slot  
 * Type: `Boolean`  
 * Default value: `false`  
-* Required options: `true`, `false`  
+* Allowed options: `true`, `false`  
 * Categories: `BUGFIX`, `SURVIVAL`  
   
 ## customMOTD
@@ -264,14 +273,14 @@ use csv, like 'tps,mobcaps' for multiple loggers, none for nothing
 Saplings turn into dead shrubs in hot climates and no water access  
 * Type: `Boolean`  
 * Default value: `false`  
-* Required options: `true`, `false`  
+* Allowed options: `true`, `false`  
 * Categories: `FEATURE`  
   
 ## explosionNoBlockDamage
 Explosions won't destroy blocks  
 * Type: `Boolean`  
 * Default value: `false`  
-* Required options: `true`, `false`  
+* Allowed options: `true`, `false`  
 * Categories: `CREATIVE`, `TNT`  
   
 ## fastRedstoneDust
@@ -281,31 +290,15 @@ by Theosib
 so behaviour of locational vanilla contraptions is not guaranteed  
 * Type: `Boolean`  
 * Default value: `false`  
-* Required options: `true`, `false`  
+* Allowed options: `true`, `false`  
 * Categories: `EXPERIMENTAL`, `OPTIMIZATION`  
-  
-## fillLimit
-Customizable fill/clone volume limit  
-* Type: `Integer`  
-* Default value: `32768`  
-* Suggested options: `32768`, `250000`, `1000000`  
-* Categories: `CREATIVE`  
-* Additional notes:  
-  * You must choose a value from 1 to 20M  
   
 ## fillUpdates
 fill/clone/setblock and structure blocks cause block updates  
 * Type: `Boolean`  
 * Default value: `true`  
-* Required options: `true`, `false`  
+* Allowed options: `true`, `false`  
 * Categories: `CREATIVE`  
-  
-## flatWorldStructureSpawning
-Allows structure mobs to spawn in flat worlds  
-* Type: `Boolean`  
-* Default value: `false`  
-* Required options: `true`, `false`  
-* Categories: `EXPERIMENTAL`, `CREATIVE`  
   
 ## flippinCactus
 Players can flip and rotate blocks when holding cactus  
@@ -313,7 +306,7 @@ Doesn't cause block updates when rotated/flipped
 Applies to pistons, observers, droppers, repeaters, stairs, glazed terracotta etc...  
 * Type: `Boolean`  
 * Default value: `false`  
-* Required options: `true`, `false`  
+* Allowed options: `true`, `false`  
 * Categories: `CREATIVE`, `SURVIVAL`, `FEATURE`  
   
 ## fogOff
@@ -321,7 +314,7 @@ Removes fog from client in the nether and the end
 Improves visibility, but looks weird  
 * Type: `Boolean`  
 * Default value: `false`  
-* Required options: `true`, `false`  
+* Allowed options: `true`, `false`  
 * Categories: `CLIENT`  
 * Additional notes:  
   * Its a client command so can be issued and potentially be effective when connecting to non-carpet/vanilla servers. In these situations (on vanilla servers) it will only affect the executing player, so each player needs to type it separately for the desired effect  
@@ -354,7 +347,7 @@ Counters are global and shared between players, 16 channels available
 Items counted are destroyed, count up to one stack per tick per hopper  
 * Type: `Boolean`  
 * Default value: `false`  
-* Required options: `true`, `false`  
+* Allowed options: `true`, `false`  
 * Categories: `COMMAND`, `CREATIVE`, `FEATURE`  
 * Additional notes:  
   * It has an accompanying command  
@@ -363,46 +356,29 @@ Items counted are destroyed, count up to one stack per tick per hopper
 Only husks spawn in desert temples  
 * Type: `Boolean`  
 * Default value: `false`  
-* Required options: `true`, `false`  
+* Allowed options: `true`, `false`  
 * Categories: `FEATURE`  
   
 ## interactionUpdates
 placing blocks cause block updates  
 * Type: `Boolean`  
 * Default value: `true`  
-* Required options: `true`, `false`  
+* Allowed options: `true`, `false`  
 * Categories: `CREATIVE`  
   
 ## lagFreeSpawning
 Spawning requires much less CPU and Memory  
 * Type: `Boolean`  
 * Default value: `false`  
-* Required options: `true`, `false`  
+* Allowed options: `true`, `false`  
 * Categories: `OPTIMIZATION`  
   
 ## language
 Sets the language for Carpet  
 * Type: `String`  
 * Default value: `en_us`  
-* Required options: `en_us`, `zh_cn`, `zh_tw`  
+* Allowed options: `en_us`, `fr_fr`, `es_ar`, `pt_br`, `zh_cn`, `zh_tw`  
 * Categories: `FEATURE`  
-  
-## leadFix
-Fixes leads breaking/becoming invisible in unloaded chunks  
-You may still get visibly broken leash links on the client side, but server side the link is still there.  
-* Type: `Boolean`  
-* Default value: `false`  
-* Required options: `true`, `false`  
-* Categories: `BUGFIX`  
-  
-## lightEngineMaxBatchSize
-Changes maximum light tasks batch size  
-Allows for a higher light suppression tolerance  
-setting it to 5 - Default limit defined by the game  
-* Type: `Integer`  
-* Default value: `5`  
-* Suggested options: `5`, `50`, `100`, `200`  
-* Categories: `EXPERIMENTAL`, `OPTIMIZATION`  
   
 ## lightningKillsDropsFix
 Lightning kills the items that drop when lightning kills an entity  
@@ -410,14 +386,14 @@ Setting to true will prevent lightning from killing drops
 Fixes [MC-206922](https://bugs.mojang.com/browse/MC-206922).  
 * Type: `Boolean`  
 * Default value: `false`  
-* Required options: `true`, `false`  
+* Allowed options: `true`, `false`  
 * Categories: `BUGFIX`  
   
 ## liquidDamageDisabled
 Disables breaking of blocks caused by flowing liquids  
 * Type: `Boolean`  
 * Default value: `false`  
-* Required options: `true`, `false`  
+* Allowed options: `true`, `false`  
 * Categories: `CREATIVE`  
   
 ## maxEntityCollisions
@@ -433,21 +409,21 @@ Customizable maximal entity collision limits, 0 for no limits
 Merges stationary primed TNT entities  
 * Type: `Boolean`  
 * Default value: `false`  
-* Required options: `true`, `false`  
+* Allowed options: `true`, `false`  
 * Categories: `TNT`  
   
 ## missingTools
 Glass can be broken faster with pickaxes  
 * Type: `Boolean`  
 * Default value: `false`  
-* Required options: `true`, `false`  
+* Allowed options: `true`, `false`  
 * Categories: `SURVIVAL`  
   
 ## moreBlueSkulls
 Increases for testing purposes number of blue skulls shot by the wither  
 * Type: `Boolean`  
 * Default value: `false`  
-* Required options: `true`, `false`  
+* Allowed options: `true`, `false`  
 * Categories: `CREATIVE`  
   
 ## movableAmethyst
@@ -456,35 +432,35 @@ Allow for them to be moved by pistons
 as well as adds extra drop when mining with silk touch pickaxe  
 * Type: `Boolean`  
 * Default value: `false`  
-* Required options: `true`, `false`  
+* Allowed options: `true`, `false`  
 * Categories: `FEATURE`  
   
 ## movableBlockEntities
 Pistons can push block entities, like hoppers, chests etc.  
 * Type: `Boolean`  
 * Default value: `false`  
-* Required options: `true`, `false`  
+* Allowed options: `true`, `false`  
 * Categories: `EXPERIMENTAL`, `FEATURE`  
   
 ## optimizedTNT
 TNT causes less lag when exploding in the same spot and in liquids  
 * Type: `Boolean`  
 * Default value: `false`  
-* Required options: `true`, `false`  
+* Allowed options: `true`, `false`  
 * Categories: `TNT`  
   
 ## perfPermissionLevel
 Required permission level for /perf command  
 * Type: `Integer`  
 * Default value: `4`  
-* Required options: `2`, `4`  
+* Allowed options: `2`, `4`  
 * Categories: `CREATIVE`  
   
 ## persistentParrots
 Parrots don't get of your shoulders until you receive proper damage  
 * Type: `Boolean`  
 * Default value: `false`  
-* Required options: `true`, `false`  
+* Allowed options: `true`, `false`  
 * Categories: `SURVIVAL`, `FEATURE`  
   
 ## piglinsSpawningInBastions
@@ -492,7 +468,7 @@ Piglins will respawn in bastion remnants
 Includes piglins, brutes, and a few hoglins  
 * Type: `Boolean`  
 * Default value: `false`  
-* Required options: `true`, `false`  
+* Allowed options: `true`, `false`  
 * Categories: `FEATURE`  
   
 ## pingPlayerListLimit
@@ -508,26 +484,8 @@ Customizable server list ping (Multiplayer menu) playerlist sample limit
 fixes block placement rotation issue when player rotates quickly while placing blocks  
 * Type: `Boolean`  
 * Default value: `false`  
-* Required options: `true`, `false`  
+* Allowed options: `true`, `false`  
 * Categories: `BUGFIX`  
-  
-## portalCreativeDelay
-Amount of delay ticks to use a nether portal in creative  
-* Type: `Integer`  
-* Default value: `1`  
-* Suggested options: `1`, `40`, `80`, `72000`  
-* Categories: `CREATIVE`  
-* Additional notes:  
-  * You must choose a value from 1 to 72000  
-  
-## portalSurvivalDelay
-Amount of delay ticks to use a nether portal in survival  
-* Type: `Integer`  
-* Default value: `80`  
-* Suggested options: `1`, `40`, `80`, `72000`  
-* Categories: `SURVIVAL`  
-* Additional notes:  
-  * You must choose a value from 1 to 72000  
   
 ## pushLimit
 Customizable piston push limit  
@@ -539,10 +497,10 @@ Customizable piston push limit
   * You must choose a value from 1 to 1024  
   
 ## quasiConnectivity
-Pistons, droppers and dispensers react if block above them is powered  
-* Type: `Boolean`  
-* Default value: `true`  
-* Required options: `true`, `false`  
+Pistons, droppers, and dispensers check for power to the block(s) above them.  
+Defines the range at which pistons, droppers, and dispensers check for 'quasi power'.  
+* Type: `Integer`  
+* Default value: `1`  
 * Categories: `CREATIVE`  
   
 ## railPowerLimit
@@ -559,7 +517,7 @@ Nether basalt generator without soul sand below
   .. will convert into blackstone instead  
 * Type: `Boolean`  
 * Default value: `false`  
-* Required options: `true`, `false`  
+* Allowed options: `true`, `false`  
 * Categories: `FEATURE`  
   
 ## renewableCoral
@@ -567,21 +525,21 @@ Coral structures will grow with bonemeal from coral plants
 Expanded also allows growing from coral fans for sustainable farming outside of warm oceans  
 * Type: `RenewableCoralMode`  
 * Default value: `false`  
-* Required options: `false`, `expanded`, `true`  
+* Allowed options: `false`, `expanded`, `true`  
 * Categories: `FEATURE`  
   
 ## renewableDeepslate
 Lava and water generate deepslate and cobbled deepslate instead below Y0  
 * Type: `Boolean`  
 * Default value: `false`  
-* Required options: `true`, `false`  
+* Allowed options: `true`, `false`  
 * Categories: `FEATURE`  
   
 ## renewableSponges
 Guardians turn into Elder Guardian when struck by lightning  
 * Type: `Boolean`  
 * Default value: `false`  
-* Required options: `true`, `false`  
+* Allowed options: `true`, `false`  
 * Categories: `FEATURE`  
   
 ## rotatorBlock
@@ -589,7 +547,7 @@ Cactus in dispensers rotates blocks.
 Rotates block anti-clockwise if possible  
 * Type: `Boolean`  
 * Default value: `false`  
-* Required options: `true`, `false`  
+* Allowed options: `true`, `false`  
 * Categories: `FEATURE`, `DISPENSER`  
   
 ## scriptsAppStore
@@ -608,21 +566,21 @@ Scarpet script from world files will autoload on server/world start
 if /script is enabled  
 * Type: `Boolean`  
 * Default value: `true`  
-* Required options: `true`, `false`  
+* Allowed options: `true`, `false`  
 * Categories: `SCARPET`  
   
 ## scriptsDebugging
 Enables scripts debugging messages in system log  
 * Type: `Boolean`  
 * Default value: `false`  
-* Required options: `true`, `false`  
+* Allowed options: `true`, `false`  
 * Categories: `SCARPET`  
   
 ## scriptsOptimization
 Enables scripts optimization  
 * Type: `Boolean`  
 * Default value: `true`  
-* Required options: `true`, `false`  
+* Allowed options: `true`, `false`  
 * Categories: `SCARPET`  
   
 ## sculkSensorRange
@@ -638,14 +596,14 @@ Customizable sculk sensor range
 Shulkers will respawn in end cities  
 * Type: `Boolean`  
 * Default value: `false`  
-* Required options: `true`, `false`  
+* Allowed options: `true`, `false`  
 * Categories: `FEATURE`  
   
 ## silverFishDropGravel
 Silverfish drop a gravel item when breaking out of a block  
 * Type: `Boolean`  
 * Default value: `false`  
-* Required options: `true`, `false`  
+* Allowed options: `true`, `false`  
 * Categories: `FEATURE`  
   
 ## simulationDistance
@@ -662,20 +620,11 @@ Set to 0 to not override the value in server settings.
 smooth client animations with low tps settings  
 works only in SP, and will slow down players  
 * Type: `Boolean`  
-* Default value: `false`  
-* Required options: `true`, `false`  
+* Default value: `true`  
+* Allowed options: `true`, `false`  
 * Categories: `CREATIVE`, `SURVIVAL`, `CLIENT`  
 * Additional notes:  
   * Its a client command so can be issued and potentially be effective when connecting to non-carpet/vanilla servers. In these situations (on vanilla servers) it will only affect the executing player, so each player needs to type it separately for the desired effect  
-  
-## spawnChunksSize
-Changes size of spawn chunks  
-Defines new radius  
-setting it to 0 - disables spawn chunks  
-* Type: `Integer`  
-* Default value: `11`  
-* Suggested options: `0`, `11`  
-* Categories: `CREATIVE`  
   
 ## stackableShulkerBoxes
 Empty shulker boxes can stack when thrown on the ground.  
@@ -724,28 +673,46 @@ Required on client to work properly
 summoning a lightning bolt has all the side effects of natural lightning  
 * Type: `Boolean`  
 * Default value: `false`  
-* Required options: `true`, `false`  
+* Allowed options: `true`, `false`  
 * Categories: `CREATIVE`  
   
 ## superSecretSetting
 Gbhs sgnf sadsgras fhskdpri!!!  
 * Type: `Boolean`  
 * Default value: `false`  
-* Required options: `true`, `false`  
+* Allowed options: `true`, `false`  
 * Categories: `EXPERIMENTAL`  
+  
+## thickFungusGrowth
+Allows to grow nether fungi with 3x3 base with bonemeal  
+Setting to 'all' will make all nether fungi grow into 3x3 trees  
+Setting to 'random' will make 6% of all nether fungi grow into 3x3 trees  
+(this being consistent with worldgen)  
+* Type: `FungusGrowthMode`  
+* Default value: `false`  
+* Allowed options: `false`, `random`, `all`  
+* Categories: `SURVIVAL`, `FEATURE`  
+  
+## tickSyncedWorldBorders
+Makes world borders move based on in game time instead of real time  
+This has the effect that when the tick rate changes the world border speed also changes proportional to it  
+* Type: `Boolean`  
+* Default value: `false`  
+* Allowed options: `true`, `false`  
+* Categories: `FEATURE`  
   
 ## tntDoNotUpdate
 TNT doesn't update when placed against a power source  
 * Type: `Boolean`  
 * Default value: `false`  
-* Required options: `true`, `false`  
+* Allowed options: `true`, `false`  
 * Categories: `CREATIVE`, `TNT`  
   
 ## tntPrimerMomentumRemoved
 Removes random TNT momentum when primed  
 * Type: `Boolean`  
 * Default value: `false`  
-* Required options: `true`, `false`  
+* Allowed options: `true`, `false`  
 * Categories: `CREATIVE`, `TNT`  
   
 ## tntRandomRange
@@ -784,13 +751,13 @@ Set to 0 to not override the value in server settings.
 Experience will drop from all experience barring blocks with any explosion type  
 * Type: `Boolean`  
 * Default value: `false`  
-* Required options: `true`, `false`  
+* Allowed options: `true`, `false`  
 * Categories: `SURVIVAL`, `FEATURE`  
   
 ## xpNoCooldown
 Players absorb XP instantly, without delay  
 * Type: `Boolean`  
 * Default value: `false`  
-* Required options: `true`, `false`  
+* Allowed options: `true`, `false`  
 * Categories: `CREATIVE`  
   
